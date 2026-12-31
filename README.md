@@ -81,9 +81,14 @@ _Overview page._
 
 ## Requirements
 
-- **DeepSeek Harness (DSH)** `>=0.2.1-rc.3 <0.3.0-0` with the Web UI and plugin support.
-  The range is declared as `engines.dsh` in `package.json` and shown by the DSH plugin
-  market; development and testing ran on DSH `0.2.1-rc.3`–`0.2.2-rc.3` (desktop profile).
+- **DeepSeek Harness (DSH)** `^0.2.1-rc.3 || ^0.3.0-rc.1 || ^0.4.0-rc.1` with the Web UI
+  and plugin support. The range is declared as `engines.dsh` in `package.json` and shown
+  by the DSH plugin market; development and testing ran on DSH `0.2.1-rc.3`–`0.2.2-rc.5`,
+  the client surfaces were reviewed against the `0.3.0-rc.1` and `0.4.0-rc.1` upgrade
+  guides, and DSH `0.4.0-rc.1` and `0.4.0-rc.2` were verified on the desktop profile.
+  DSH 0.4 still exposes `WorkspaceView.path` (the main directory of the workspace's
+  default environment) and `WorkspaceView.sessionIds`, which the board uses for workspace
+  names, the workspace filter and child-session inheritance.
   “Continue” needs the session projection added in DSH `0.2.2-rc.2`; older hosts simply
   hide that button and every other feature keeps working.
 - The package is ESM (`"type": "module"`) and loads `react` from the running DSH host, so

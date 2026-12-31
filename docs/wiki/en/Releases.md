@@ -9,6 +9,7 @@ versions are listed on the
 
 | Version | Highlights |
 | --- | --- |
+| [v1.3.0](https://github.com/Thunderunruly/session-kanban/releases/tag/v1.3.0) | DSH 0.4 support: `engines.dsh` widened to `^0.2.1-rc.3 \|\| ^0.3.0-rc.1 \|\| ^0.4.0-rc.1` (also recording the DSH 0.3 compatibility declaration published as npm 1.2.1), verified on DSH `0.4.0-rc.1` and `0.4.0-rc.2`; DSH 0.4's `WorkspaceView` still exposes `path` (the default environment's main directory) and `sessionIds`, so workspace names, filtering and child-session inheritance are unchanged |
 | [v1.2.0](https://github.com/Thunderunruly/session-kanban/releases/tag/v1.2.0) | Continue a failed session from the board: when the host reports the latest request step failed and is still resumable, the card shows a Continue button under its latest result and sends the empty continuation prompt (requires DSH `0.2.2-rc.2`+; hidden on older hosts, on subagent sessions and while human input is queued); card, stat and overview surfaces now follow the host card theme tokens |
 | [v1.1.7](https://github.com/Thunderunruly/session-kanban/releases/tag/v1.1.7) | Toolbar wrapping fix: the search field is now the flexible item (236px, shrinking to a 180px floor), so a page scrollbar appearing on a busier tab — or a bolded active tab label — no longer flips the toolbar between one and two rows at the same window width |
 | [v1.1.6](https://github.com/Thunderunruly/session-kanban/releases/tag/v1.1.6) | Plugin-market metadata completed: the host requirement is declared via `engines.dsh` (`>=0.2.1-rc.3 <0.3.0-0`), so the market no longer reports it as undeclared; a new `screenshots.json` gives market cards their preview strip |
@@ -33,4 +34,3 @@ dsh plugin --profile web add dsh-session-kanban@latest
 ```
 
 Reload the DSH window after upgrading.
-
